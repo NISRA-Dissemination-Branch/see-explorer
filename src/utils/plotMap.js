@@ -457,9 +457,9 @@ export async function plotMap (tables, geog_type) {
         
         // page_title.textContent = `NISRA Data Explorer - ${tables[matrix].name}`;
 
-        nav_theme.textContent = tables[geo_menu.value].theme;        
-        nav_subject.textContent = tables[geo_menu.value].subject;    
-        nav_product.textContent = tables[geo_menu.value].product;
+        nav_theme.textContent = tables[geo_menu.value].theme;
+        nav_subject.textContent = tables[geo_menu.value].topic;
+        nav_product.textContent = tables[geo_menu.value].name;
         
         const updated_text = `${result.updated.substr(8, 2)}/${result.updated.substr(5, 2)}/${result.updated.substr(0, 4)}`;
         
