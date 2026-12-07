@@ -17,6 +17,7 @@ jobs:
             any::dplyr
             any::jsonlite
             any::V8
+            any::readxl
 
       - name: Check out repository
         uses: actions/checkout@v6
